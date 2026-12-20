@@ -33,4 +33,4 @@ dotnet run
 
 ## Схема алгоритма
 
-![Схема алгоритма](diagrams/schema.png)
+![Схема алгоритма](schema.png)
